@@ -1,0 +1,12 @@
+SWYNEX Task 1 validation summary
+================================
+Practice records: 16
+Practice passed: 16
+Practice failed: 0
+Synthetic invalid-input tests: 3
+Synthetic tests passed: 3
+Synthetic tests failed: 0
+Checklist validation cases: 3
+Checklist cases passed: 3
+Checklist cases failed: 0
+Note: Python functional/data validation only; not RTL simulation or hardware testing.
